@@ -121,6 +121,7 @@ const Crud = () => {
               </tr>
             </thead>
 
+
             <tbody className="divide-y">
               {data
                 .filter((e) => e.status.toString().includes(select)).filter((e) =>
@@ -165,7 +166,7 @@ const Crud = () => {
                         onClick={() => deleterUser(e.id)}
                         className="text-red-500 hover:text-red-600 text-lg"
                       >
-                        🗑️
+                        🗑
                       </button>
 
                       <button
@@ -218,6 +219,7 @@ const Crud = () => {
               <option value="active">Active</option>
               <option value="inactive">Inactive</option>
             </select>
+
 
             <button
               onClick={addUser}
