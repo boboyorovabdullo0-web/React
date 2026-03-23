@@ -1,0 +1,33 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "fullname": "Ali Ahmadov",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+      "city": "Dushanbe",
+      "status": true
+    },
+    {
+      "id": "2",
+      "fullname": "Vali Karimov",
+      "avatar": "https://i.pravatar.cc/150?img=2",
+      "city": "Kulob",
+      "status": false
+    },
+    {
+      "id": "3",
+      "fullname": "Said Rahimov",
+      "avatar": "https://i.pravatar.cc/150?img=3",
+      "city": "Boxtar",
+      "status": true
+    },
+    {
+      "id": "4",
+      "fullname": "Hakimov Ibrohim",
+      "avatar": "https://i.pravatar.cc/150?img=4",
+      "city": "Vahdat",
+      "status": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
